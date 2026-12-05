@@ -40,7 +40,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - uses: jbangdev/jbang-action@03f9f9f6881262b315ec6b6c7d02d8af52ac889a # v0.142.0
+      - uses: jbangdev/jbang-action@8cf271733fc478c97378f5a5b063be389ba443a6 # v0.144.0
         with:
           script: com.github.nbbrd.heylogs:heylogs-cli:0.19.1:bin
           scriptargs: check CHANGELOG.md --format github-actions
